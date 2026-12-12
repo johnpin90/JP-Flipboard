@@ -20,3 +20,10 @@ In Settings > Pages, select Deploy from a branch, main, / (root), then Save. No 
 Open the Pages URL in Safari and choose Share > Add to Home Screen. Use the sound control or a mode button to unlock audio. Screen wake lock/fullscreen support varies by device; Auto-Lock or Guided Access may be required. Nightstand mode mutes mechanical sound. Settings and agenda stay in browser storage; clearing website data removes them. No cloud synchronization.
 
 This is an initial prototype; device-specific audio, PWA installation, offline and layout behavior should be tested on actual iOS devices.
+
+## v0.2
+- Seconds on the clock and classic board, with split upper/lower clock leaves and optional per-second clicks.
+- Separate visual identities: bright pixel landscapes, rainbow-accent retro clock, dark amber nightstand, blue dashboard, mechanical letter board, and Color Studio.
+- Color Studio: rainbow wave, mosaic, Christmas tree, pixel heart, and northern lights; select a pattern in Settings.
+- On-device alarms: one-time and daily, test tone, stop and five-minute snooze. Tap the alarm icon to configure or enable audio after reopening. Only use these alarms while the app is visible, awake, and audio is active. For critical alarms and locked-screen operation use Apple Clock. No native Apple integration in this release.
+- No changes to Render or other repositories. Apple Calendar and Shortcuts are deferred.
