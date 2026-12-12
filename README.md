@@ -17,7 +17,7 @@ A personal animated smart display by JP Solutions. No backend, accounts, build s
 In Settings > Pages, select Deploy from a branch, main, / (root), then Save. No build or package installation required. To run locally, serve the repository with any static HTTP server.
 
 ## iPhone and iPad
-Open the Pages URL in Safari and choose Share > Add to Home Screen. Use the sound control or a mode button to unlock audio. Screen wake lock/fullscreen support varies by device; Auto-Lock or Guided Access may be required. Nightstand mode mutes mechanical sound. Settings and agenda stay in browser storage; clearing website data removes them. No cloud synchronization.
+Open the Pages URL in Safari and choose Share > Add to Home Screen. Use the sound control or a mode button to unlock audio. Screen wake lock/fullscreen support varies by device; Auto-Lock or Guided Access may be required. Mechanical sound is controlled by the Sound toggle; it is not automatically muted in nightstand mode. Settings and agenda stay in browser storage; clearing website data removes them. No cloud synchronization.
 
 This is an initial prototype; device-specific audio, PWA installation, offline and layout behavior should be tested on actual iOS devices.
 
@@ -27,3 +27,13 @@ This is an initial prototype; device-specific audio, PWA installation, offline a
 - Color Studio: rainbow wave, mosaic, Christmas tree, pixel heart, and northern lights; select a pattern in Settings.
 - On-device alarms: one-time and daily, test tone, stop and five-minute snooze. Tap the alarm icon to configure or enable audio after reopening. Only use these alarms while the app is visible, awake, and audio is active. For critical alarms and locked-screen operation use Apple Clock. No native Apple integration in this release.
 - No changes to Render or other repositories. Apple Calendar and Shortcuts are deferred.
+
+## v0.3
+- Ambient photos is a separate, non-tile photographic mode, with optional minimal clock, slow pan/zoom, manual next photo, time-of-day selection and slideshow. Pixel art remains available separately.
+- The web Audio Session API requests playback when the user enables audio, where supported. This can allow sound with the silent switch on, but iOS may still require a tap, may interrupt audio, and respects media volume. The mechanical sound toggle applies to nightstand mode too. Photo mode is intentionally free of per-second mechanical clicking.
+- Four fixed CC0 photographs are fetched on demand from Wikimedia Commons and cached when supported. First-time loading requires internet; there is no paid image API or Render traffic. Credits:
+  - [Mountains by the lake — Georgia Dixon](https://commons.wikimedia.org/wiki/File:Mountains_by_the_lake_(Unsplash).jpg)
+  - [Ocean coast at sunset — Grace Caadiang](https://commons.wikimedia.org/wiki/File:Ocean_coast_at_sunset_(Unsplash).jpg)
+  - [Sunset with mountain landscape — Adriel Kloppenburg](https://commons.wikimedia.org/wiki/File:Sunset_with_mountain_landscape._(Unsplash).jpg)
+  - [Starry sky over a mountain and a lake — Priscilla Du Preez](https://commons.wikimedia.org/wiki/File:Starry_sky_over_a_mountain_and_a_lake_(Unsplash).jpg)
+- Alarm scheduling remains foreground-only; use native Clock for important alarms. Apple integrations remain deferred.
